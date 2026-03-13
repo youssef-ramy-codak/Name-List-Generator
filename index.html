@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مولّد قائمة الأسماء</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+  </div>
+
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+      <div class="header-icon">📋</div>
+      <h1>مولّد قائمة الأسماء</h1>
+      <p>أدخل الأسماء واضغط على الزر لإنشاء القائمة</p>
+    </div>
+
+    <!-- Input Card -->
+    <div class="card inputs-card">
+      <h2 class="card-title">✏️ أدخل الأسماء</h2>
+      <div class="inputs-grid">
+        <div class="input-group">
+          <label for="name1">الاسم الأول</label>
+          <input type="text" id="name1" placeholder="اكتب الاسم الأول..." />
+        </div>
+        <div class="input-group">
+          <label for="name2">الاسم الثاني</label>
+          <input type="text" id="name2" placeholder="اكتب الاسم الثاني..." />
+        </div>
+        <div class="input-group">
+          <label for="name3">الاسم الثالث</label>
+          <input type="text" id="name3" placeholder="اكتب الاسم الثالث..." />
+        </div>
+        <div class="input-group">
+          <label for="name4">الاسم الرابع</label>
+          <input type="text" id="name4" placeholder="اكتب الاسم الرابع..." />
+        </div>
+        <div class="input-group">
+          <label for="name5">الاسم الخامس</label>
+          <input type="text" id="name5" placeholder="اكتب الاسم الخامس..." />
+        </div>
+        <div class="input-group">
+          <label for="name6">الاسم السادس</label>
+          <input type="text" id="name6" placeholder="اكتب الاسم السادس..." />
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button id="generateBtn" onclick="generateList()">
+          <span class="btn-icon">⚡</span>
+          Generate List
+        </button>
+        <button id="clearBtn" onclick="clearAll()">
+          <span class="btn-icon">🗑️</span>
+          مسح الكل
+        </button>
+      </div>
+    </div>
+
+    <!-- Result Card -->
+    <div class="card result-card" id="resultCard">
+      <h2 class="card-title">📜 قائمة الأسماء</h2>
+      <div id="nameCount" class="name-count"></div>
+      <ul id="nameList" class="name-list"></ul>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
